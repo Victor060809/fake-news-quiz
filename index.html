@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Verdade ou Fake News?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="inicio">
+
+    <div class="inicio-card">
+
+        <h1>📰 Desafio das Fake News</h1>
+
+        <p>
+            Teste seus conhecimentos sobre notícias verdadeiras e falsas.
+            Você só poderá avançar quando responder corretamente!
+        </p>
+
+        <button onclick="iniciarJogo()" class="btnInicio">
+            ▶️ Começar Jogo
+        </button>
+
+    </div>
+
+</div>
+
+    <div class="container" style="display:none;">
+
+        <h1>📰 Verdade ou Fake News?</h1>
+
+        <div class="topo">
+            <span id="progresso">Pergunta 1 de 5</span>
+            <span id="pontuacao">⭐ Acertos: 0</span>
+        </div>
+
+        <div class="barra">
+            <div id="barraProgresso"></div>
+        </div>
+
+        <div class="quiz">
+
+            <h2 id="pergunta"></h2>
+
+            <div class="botoes">
+                <button class="verdadeiro" onclick="responder(true)">
+                    ✅ Verdadeira
+                </button>
+
+                <button class="falso" onclick="responder(false)">
+                    ❌ Falsa
+                </button>
+            </div>
+
+            <div id="mensagem"></div>
+
+            <button id="proximo" onclick="proximaPergunta()">
+                Próxima Pergunta ➜
+            </button>
+
+        </div>
+
+    </div>
+
+    <div id="final" class="oculto">
+
+        <h1>🏆 Parabéns!</h1>
+
+        <h2 id="resultadoFinal"></h2>
+
+        <button onclick="reiniciar()">
+            🔄 Jogar Novamente
+        </button>
+
+    </div>
+
+    <!-- Sons -->
+    <audio id="somAcerto">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2000/2000-preview.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="somErro">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2955/2955-preview.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
